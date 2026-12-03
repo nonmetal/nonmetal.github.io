@@ -5,7 +5,7 @@ collection: "publications"
 category: "conferences"
 permalink: "/publication/2026-08-30-predictor-rl"
 date: 2026-08-30
-spotlight: 5
+spotlight: 2
 authors: "Joonyong Park, Jerry Li"
 venue: "Proceedings of EACL 2027 (Main Conference)"
 venue_short: "EACL 2027 · Main"
